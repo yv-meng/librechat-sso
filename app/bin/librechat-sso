@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/librechat-sso/bin/gateway_server.py --app librechat-sso --adapter librechat
