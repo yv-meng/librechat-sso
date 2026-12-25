@@ -1,0 +1,181 @@
+[zh-cn]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: LibreChat 的 TOS 认证网关、访问审计与 webhook 事件入口；把消息/会话/用户/登录/agent 事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: LibreChat 的 TOS 认证网关、访问审计与 webhook 事件入口；把消息/会话/用户/登录/agent 事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: LibreChat 的 TOS 认证网关、访问审计与 webhook 事件入口；把消息/会话/用户/登录/agent 事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: LibreChat 的 TOS 认证网关、访问审计与 webhook 事件入口；把消息/会话/用户/登录/agent 事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "LibreChat AI Workspace"
+auth = "Awa"
+descript = "LibreChat AI Workspace: TOS-authenticated gateway, access audit and webhook event bridge for LibreChat. Normalizes message, conversation, user, login and agent events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/librechat-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
